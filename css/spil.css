@@ -45,7 +45,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url(svg/baggrund.svg);
+  background-image: url(../billeder/baggrund.svg);
   background-size: cover;
 }
 
@@ -70,7 +70,7 @@
 #stinksvamp_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(svg/stinksvamp_1.svg);
+  background-image: url(../billeder/stinksvamp_1.svg);
   background-size: cover;
 }
 
@@ -85,7 +85,7 @@
 #fluesvamp_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(svg/fluesvamp_1.svg);
+  background-image: url(../billeder/fluesvamp_1.svg);
   background-size: cover;
 }
 
@@ -100,7 +100,7 @@
 #carljohan_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(svg/carljohan_b.svg);
+  background-image: url(../billeder/carljohan_b.svg);
   background-size: cover;
 }
 
@@ -112,7 +112,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url(svg/forgrund.svg);
+  background-image: url(../billeder/forgrund.svg);
   background-size: cover;
 }
 
@@ -131,7 +131,7 @@
   position: absolute;
   top: 60%;
   left: 5%;
-  background-image: url(svg/ui_time.svg);
+  background-image: url(../billeder/ui_time.svg);
   background-size: cover;
 }
 
@@ -141,7 +141,7 @@
   position: absolute;
   top: 75%;
   left: 15%;
-  background-image: url(svg/ui_points.svg);
+  background-image: url(../billeder/ui_points.svg);
   background-size: cover;
 }
 
@@ -151,7 +151,7 @@
   position: absolute;
   top: 82%;
   left: 3%;
-  background-image: url(svg/ui_life.svg);
+  background-image: url(../billeder/ui_life.svg);
   background-size: cover;
 }
 
@@ -163,6 +163,6 @@
   position: absolute;
   top: 0%;
   left: 0%;
-  background-image: url(svg/mellemgrund.svg);
+  background-image: url(../billeder/mellemgrund.svg);
   background-size: cover;
 }
