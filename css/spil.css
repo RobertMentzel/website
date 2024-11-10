@@ -59,7 +59,7 @@
 
 /* Herunder er alle 3 svampe game elements */
 
-#stinksvamp_container {
+#kat_grå_container {
   width: 15%;
   aspect-ratio: 400/500;
   position: absolute;
@@ -67,14 +67,14 @@
   left: 70%;
 }
 
-#stinksvamp_sprite {
+#kat_grå_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(../billeder/stinksvamp_1.svg);
+  background-image: url();
   background-size: cover;
 }
 
-#fluesvamp_container {
+#pengesedler_container {
   width: 10%;
   aspect-ratio: 350/400;
   position: absolute;
@@ -82,14 +82,14 @@
   left: 82%;
 }
 
-#fluesvamp_sprite {
+#pengesedler_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(../billeder/fluesvamp_1.svg);
+  background-image: url(../billeder/pengesedler.svg);
   background-size: cover;
 }
 
-#carljohan_container {
+#kat_brun_container {
   width: 8%;
   aspect-ratio: 250/350;
   position: absolute;
@@ -97,24 +97,17 @@
   left: 39%;
 }
 
-#carljohan_sprite {
+#kat_brun_sprite {
   width: 100%;
   height: 100%;
-  background-image: url(../billeder/carljohan_b.svg);
+  background-image: url(../billeder/kat_brun.svg);
   background-size: cover;
+  position: relative;
+  top: 100px;
+  left: 200px;
 }
 
 /* Heroven er alle 3 svampe game elements */
-
-#game_foreground {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background-image: url(../billeder/forgrund.svg);
-  background-size: cover;
-}
 
 #game_ui {
   width: 100%;
@@ -131,7 +124,7 @@
   position: absolute;
   top: 60%;
   left: 5%;
-  background-image: url(../billeder/ui_time.svg);
+  background-image: url();
   background-size: cover;
 }
 
@@ -141,7 +134,7 @@
   position: absolute;
   top: 75%;
   left: 15%;
-  background-image: url(../billeder/ui_points.svg);
+  background-image: url();
   background-size: cover;
 }
 
@@ -151,18 +144,19 @@
   position: absolute;
   top: 82%;
   left: 3%;
-  background-image: url(../billeder/ui_life.svg);
+  background-image: url();
   background-size: cover;
 }
 
 /*  Heroven er ui elemnterne*/
 
-#grass {
+#forgrund {
   width: 100%;
-  aspect-ratio: 16/9;
+  height: 100%;
+  aspect-ratio: 1/4;
   position: absolute;
   top: 0%;
   left: 0%;
-  background-image: url(../billeder/mellemgrund.svg);
+  background-image: url(../billeder/forgrund_ui.svg);
   background-size: cover;
 }
