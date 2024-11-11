@@ -160,3 +160,40 @@
   background-image: url(../billeder/forgrund_ui.svg);
   background-size: cover;
 }
+
+.fald {
+  animation-name: fald_kf;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes fald_kf {
+  from {
+    translate: 0 -250%;
+  }
+  to {
+    translate: 0 250%;
+  }
+}
+
+.forsvind {
+  animation-name: forsvind_kf;
+  animation-duration: 2s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes forsvind_kf {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.frys {
+  animation-play-state: paused;
+}
