@@ -11,39 +11,43 @@ function sidenVises() {
 function startSpillet() {
   console.log("start spillet");
   //skjul andre skærme
-  //nustil point og liv
   //skriv point og liv ud
   //start timer -animation
-  //random position og random delay for cat
-  //random position og random delay for money
-  //start fald animationer på elementerne
-  //gør money klikbar
-  //lyt efter faldanimation på money er kørt 1 gang
-  //gør cat klikbar
-  //lyt efter faldanimation på cat er kørt 1 gang
+  document.querySelector("#kat_brun_container").classList.add("pos1");
+  document.querySelector("#pengesedler_container").classList.add("pos4");
+  document.querySelector("#kat_brun_container").classList.add("fald1");
+  document.querySelector("#pengesedler_container").classList.add("fald2");
+  document.querySelector("#kat_brun_container").addEventListener("click", clickCat);
+  document.querySelector("#pengesedler_container").addEventListener("click", clickMoney);
+  document.querySelector("#pengesedler_container").addEventListener("animationiteration", moneyFaldReset);
+  document.querySelector("#kat_brun_container").addEventListener("click", clickCat);
+  document.querySelector("#kat_brun_container").addEventListener("animationiteration", catFaldReset);
+
   //lyt efter timeranimation er færdig
-  clickMoney();
 }
 
 function clickMoney() {
   console.log("money er klikket");
   //få 1 point
-  point++;
   //skriv point ud
   //afspil "kaching" lyd
-  //start spinning/rotate-fade animation
+  document.querySelector("#pengesedler_container").classList.add("frys");
+  document.querySelector("#pengesedler_sprite").classList.add("forsvind1");
+  document.querySelector("#pengesedler_sprite").addEventListener("animationend", moneyClickReset);
+
   //lyt efter spinning/rotate-fade animation er færdig
 }
 
 function moneyClickReset() {
   console.log("falde animation kører igen");
   //vis element igen
-  //money skal have ny random position
+  document.querySelector("#pengesedler_container").classList.add("pos4");
+  document.querySelector("#pengesedler_container").classList.add("fald1");
   //genstart faldeanimationen
 }
 
-function moneyfaldReset() {
-  console.log("money er falde");
+function moneyFaldReset() {
+  console.log("money er faldet 1 gang");
   //mist et point
   //skriv point ud
   //afspil "TILL THIS DAY!" lyd
@@ -59,19 +63,21 @@ function clickCat() {
   //mist et liv
   //skriv liv ud
   //afspil katte-hvæse lyd
-  //start shaking-fade animation
-  //lyt efter shaking-fade animation er færdig
+  document.querySelector("#kat_brun_container").classList.add("frys");
+  document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
+  document.querySelector("#kat_brun_sprite").addEventListener("animationend", catClickReset);
 }
-
 function catClickReset() {
-  console.log("");
+  console.log("Cat resetter position og kører igen");
   //vis element igen
+  document.querySelector("#kat_brun_container").classList.add("pos2");
+  document.querySelector("#kat_brun_container").classList.add("fald2");
   //cat skal have ny random position
   //genstart faldeanimationen
 }
 
 function catFaldReset() {
-  console.log("");
+  console.log("Cat er faldet 1 gang");
   //vis element igen
   //cat skal have ny random position
   //genstart faldeanimationen
