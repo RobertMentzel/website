@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="dPa3eCRp1KqCvTpyh3m8" name="Page-1">
-        <mxGraphModel dx="1216" dy="787" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="457" dy="447" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -171,19 +171,18 @@
                 <mxCell id="90" value="Fjern alle eventListerner-ere" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="88" vertex="1">
                     <mxGeometry y="50" width="170" height="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="91" value="[point &amp;gt; 10]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="90" target="92" edge="1">
+                <mxCell id="91" value="[point &amp;gt; 10]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="89" target="92" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1060" y="520" as="targetPoint"/>
                         <Array as="points">
-                            <mxPoint x="1075" y="510"/>
-                            <mxPoint x="1220" y="510"/>
+                            <mxPoint x="1220" y="445"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="92" value="levelComplete" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=92;" parent="1" vertex="1">
                     <mxGeometry x="1150" y="530" width="140" height="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="93" value="Vis Winning skærm" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="92" vertex="1">
+                <mxCell id="93" value="Vis Winning skærm&#10;Afspil &quot;Money Mayweather&quot; lyd" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="92" vertex="1">
                     <mxGeometry y="30" width="140" height="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="93" target="102" edge="1">
@@ -194,26 +193,15 @@
                 <mxCell id="95" value="gameOver1" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=92;" parent="1" vertex="1">
                     <mxGeometry x="900" y="527" width="140" height="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="96" value="Vis gameover skærm 1" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="95" vertex="1">
+                <mxCell id="96" value="Vis gameover skærm 1&#10;Afspil &quot;DO BETTER&quot; lyd" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="95" vertex="1">
                     <mxGeometry y="30" width="140" height="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="98" value="[point &amp;lt; 10]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="90" target="95" edge="1">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="98" value="[point &amp;lt; 10]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="89" target="95" edge="1">
+                    <mxGeometry x="0.1211" relative="1" as="geometry">
                         <mxPoint x="974" y="530" as="targetPoint"/>
                         <Array as="points">
-                            <mxPoint x="1075" y="510"/>
-                            <mxPoint x="970" y="510"/>
+                            <mxPoint x="970" y="440"/>
                         </Array>
-                        <mxPoint as="offset"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" source="90" target="95" edge="1">
-                    <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="939" y="530" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
-                <mxCell id="100" value="[ingen liv tilbage]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="99" vertex="1" connectable="0">
-                    <mxGeometry x="0.2849" relative="1" as="geometry">
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
@@ -250,7 +238,7 @@
                 <mxCell id="109" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="96" target="101" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="110" value="faldFaldReset" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=37;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=25;" parent="1" vertex="1">
+                <mxCell id="110" value="moneyFaldReset" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=37;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=25;" parent="1" vertex="1">
                     <mxGeometry x="145" y="770" width="190" height="137" as="geometry"/>
                 </mxCell>
                 <mxCell id="118" value="Mist et liv" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="110" vertex="1">
@@ -284,38 +272,33 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="122" value="catFaldReset" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=37;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=25;" parent="1" vertex="1">
-                    <mxGeometry x="530" y="750" width="190" height="137" as="geometry"/>
-                </mxCell>
-                <mxCell id="123" value="Få ét point" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="122" vertex="1">
-                    <mxGeometry y="37" width="190" height="20" as="geometry"/>
-                </mxCell>
-                <mxCell id="128" value="Skriv point ud" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="122" vertex="1">
-                    <mxGeometry y="57" width="190" height="20" as="geometry"/>
+                    <mxGeometry x="530" y="750" width="190" height="97" as="geometry"/>
                 </mxCell>
                 <mxCell id="129" value="Vis element igen" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="122" vertex="1">
-                    <mxGeometry y="77" width="190" height="20" as="geometry"/>
+                    <mxGeometry y="37" width="190" height="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="124" value="Ny random position" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="122" vertex="1">
-                    <mxGeometry y="97" width="190" height="20" as="geometry"/>
+                    <mxGeometry y="57" width="190" height="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="125" value="Genstart fald -animation" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="122" vertex="1">
-                    <mxGeometry y="117" width="190" height="20" as="geometry"/>
+                    <mxGeometry y="77" width="190" height="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="134" value="gameOver2" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=92;" vertex="1" parent="1">
-                    <mxGeometry x="1020" y="580" width="140" height="50" as="geometry"/>
+                <mxCell id="134" value="gameOver2" style="swimlane;fontStyle=4;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;rounded=1;absoluteArcSize=1;arcSize=92;" parent="1" vertex="1">
+                    <mxGeometry x="1000" y="585" width="180" height="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="135" value="Vis gameover skærm 2" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" vertex="1" parent="134">
-                    <mxGeometry y="30" width="140" height="20" as="geometry"/>
+                <mxCell id="135" value="Vis gameover skærm 2&#10;Afspil &quot;CANCEL THIS MENACE&quot; lyd" style="fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacingLeft=5;" parent="134" vertex="1">
+                    <mxGeometry y="30" width="180" height="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="137" value="[kat klikket 3 gange]" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.393;entryY=-0.06;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="90" target="134">
-                    <mxGeometry x="0.3084" relative="1" as="geometry">
+                <mxCell id="137" value="[kat klikket 3 gange/ingen liv tilbage]" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="90" edge="1">
+                    <mxGeometry x="-0.2523" relative="1" as="geometry">
                         <mxPoint as="offset"/>
+                        <mxPoint x="1075" y="580" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="138" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="135" target="101">
+                <mxCell id="138" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="135" target="101" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
-                            <mxPoint x="935" y="620"/>
+                            <mxPoint x="935" y="640"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
