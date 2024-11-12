@@ -76,10 +76,11 @@
 
 #pengesedler_container {
   width: 10%;
-  aspect-ratio: 350/400;
+  aspect-ratio: 200/209.56;
   position: absolute;
-  top: 17%;
-  left: 82%;
+  top: 5%;
+  left: 70%;
+  z-index: 10;
 }
 
 #pengesedler_sprite {
@@ -90,11 +91,12 @@
 }
 
 #kat_brun_container {
-  width: 8%;
+  width: 10%;
   aspect-ratio: 257.23/272.11;
   position: absolute;
   top: 28%;
   left: 39%;
+  z-index: 9;
 }
 
 #kat_brun_sprite {
@@ -104,8 +106,6 @@
   background-size: cover;
 }
 
-/* Heroven er alle 3 svampe game elements */
-
 #game_ui {
   width: 100%;
   height: 100%;
@@ -114,7 +114,6 @@
   left: 0;
 }
 
-/*  Herunder er ui elemnterne*/
 #time_board {
   width: 8%;
   aspect-ratio: 100/160;
@@ -148,9 +147,8 @@
 /*  Heroven er ui elemnterne*/
 
 #forgrund {
-  width: 100%;
-  height: 100%;
-  aspect-ratio: 1/4;
+  width: 32.7%;
+  aspect-ratio: 630.63/1083.24;
   position: absolute;
   top: 0%;
   left: 0%;
