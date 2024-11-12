@@ -91,7 +91,7 @@
 
 #kat_brun_container {
   width: 8%;
-  aspect-ratio: 250/350;
+  aspect-ratio: 257.23/272.11;
   position: absolute;
   top: 28%;
   left: 39%;
@@ -102,9 +102,6 @@
   height: 100%;
   background-image: url(../billeder/kat_brun.svg);
   background-size: cover;
-  position: relative;
-  top: 100px;
-  left: 200px;
 }
 
 /* Heroven er alle 3 svampe game elements */
