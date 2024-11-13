@@ -117,7 +117,6 @@
 
 #time_board {
   width: 8%;
-  aspect-ratio: 100/160;
   position: absolute;
   top: 60%;
   left: 5%;
@@ -136,11 +135,12 @@
 }
 
 #life_board {
-  width: 30%;
-  aspect-ratio: 600/200;
+  font-size: xx-large;
+  width: 10%;
   position: absolute;
-  top: 82%;
-  left: 3%;
+  top: 40%;
+  left: 1%;
+  border: solid 10px black;
   background-image: url();
   background-size: cover;
 }

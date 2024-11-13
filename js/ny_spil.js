@@ -16,9 +16,10 @@ function startSpillet() {
   //skjul andre skærme
   points = 0;
   console.log(points);
+  document.querySelector("#score_board").textContent = points;
   liv = 3;
   console.log(liv);
-  document.querySelector("#score_board").textContent = points;
+  document.querySelector("#life_board").textContent = liv;
   //start timer -animation
   document.querySelector("#kat_brun_container").classList.add("pos1");
   document.querySelector("#pengesedler_container").classList.add("pos4");
@@ -77,6 +78,7 @@ function clickCat() {
   console.log("cat er klikket 1 gang");
   liv--;
   console.log(liv);
+  document.querySelector("#life_board").textContent = liv;
   //afspil katte-hvæse lyd
   document.querySelector("#kat_brun_container").classList.add("frys");
   document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
