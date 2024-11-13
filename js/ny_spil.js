@@ -1,4 +1,5 @@
 let points;
+let points_text = "Points" + points;
 let liv;
 
 window.addEventListener("load", sidenVises);
@@ -16,10 +17,10 @@ function startSpillet() {
   //skjul andre skærme
   points = 0;
   console.log(points);
-  document.querySelector("#score_board").textContent = points;
+  document.querySelector("#point").textContent = points;
   liv = 3;
   console.log(liv);
-  document.querySelector("#life_board").textContent = liv;
+  document.querySelector("#liv").textContent = liv;
   //start timer -animation
   document.querySelector("#kat_brun_container").classList.add("pos1");
   document.querySelector("#pengesedler_container").classList.add("pos4");
@@ -38,7 +39,7 @@ function clickMoney() {
   console.log("money er klikket");
   points++;
   console.log(points);
-  document.querySelector("#score_board").textContent = points;
+  document.querySelector("#point").textContent = points;
   //skriv point ud
   //afspil "kaching" lyd
   document.querySelector("#pengesedler_container").classList.add("frys");
@@ -64,7 +65,7 @@ function moneyFaldReset() {
   console.log("money er faldet 1 gang");
   points--;
   console.log(points);
-  document.querySelector("#score_board").textContent = points;
+  document.querySelector("#point").textContent = points;
   //skriv point ud
   //afspil "TILL THIS DAY!" lyd
   //vis element igen
@@ -78,7 +79,7 @@ function clickCat() {
   console.log("cat er klikket 1 gang");
   liv--;
   console.log(liv);
-  document.querySelector("#life_board").textContent = liv;
+  document.querySelector("#liv").textContent = liv;
   //afspil katte-hvæse lyd
   document.querySelector("#kat_brun_container").classList.add("frys");
   document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
