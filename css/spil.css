@@ -187,14 +187,6 @@
   animation-timing-function: linear;
   animation-delay: 1s;
 }
-@keyframes fald_kf {
-  from {
-    translate: 0 0%;
-  }
-  to {
-    translate: 0 630%;
-  }
-}
 
 .fald2 {
   animation-name: fald_kf;
@@ -203,12 +195,13 @@
   animation-timing-function: linear;
   animation-delay: 2s;
 }
+
 @keyframes fald_kf {
   from {
-    translate: 0 0%;
+    transform: translate(0, 0%);
   }
   to {
-    translate: 0 630%;
+    transform: translate(0, 630%);
   }
 }
 

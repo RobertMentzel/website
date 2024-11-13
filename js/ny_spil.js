@@ -1,3 +1,5 @@
+let points;
+
 window.addEventListener("load", sidenVises);
 
 function sidenVises() {
@@ -11,7 +13,8 @@ function sidenVises() {
 function startSpillet() {
   console.log("start spillet");
   //skjul andre skærme
-  //skriv point og liv ud
+  points = 0;
+  console.log(points);
   //start timer -animation
   document.querySelector("#kat_brun_container").classList.add("pos1");
   document.querySelector("#pengesedler_container").classList.add("pos4");
@@ -28,7 +31,8 @@ function startSpillet() {
 
 function clickMoney() {
   console.log("money er klikket");
-  //få 1 point
+  points++;
+  console.log(points);
   //skriv point ud
   //afspil "kaching" lyd
   document.querySelector("#pengesedler_container").classList.add("frys");
