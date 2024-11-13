@@ -37,6 +37,7 @@ function clickMoney() {
   console.log("money er klikket");
   points++;
   console.log(points);
+  document.querySelector("#score_board").textContent = points;
   //skriv point ud
   //afspil "kaching" lyd
   document.querySelector("#pengesedler_container").classList.add("frys");
@@ -60,7 +61,9 @@ function moneyClickReset() {
 
 function moneyFaldReset() {
   console.log("money er faldet 1 gang");
-  //mist et point
+  points--;
+  console.log(points);
+  document.querySelector("#score_board").textContent = points;
   //skriv point ud
   //afspil "TILL THIS DAY!" lyd
   //vis element igen
