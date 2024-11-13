@@ -2,6 +2,9 @@ let points;
 let points_text = "Points" + points;
 let liv;
 
+const katBrunContainer = document.querySelector("#kat_brun_container");
+const pengesedlerContainer = document.querySelector("#pengesedler_container");
+
 window.addEventListener("load", sidenVises);
 
 function sidenVises() {
@@ -22,15 +25,15 @@ function startSpillet() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
   //start timer -animation
-  document.querySelector("#kat_brun_container").classList.add("pos1");
-  document.querySelector("#pengesedler_container").classList.add("pos4");
-  document.querySelector("#kat_brun_container").classList.add("fald1");
-  document.querySelector("#pengesedler_container").classList.add("fald2");
-  document.querySelector("#kat_brun_container").addEventListener("click", clickCat);
-  document.querySelector("#pengesedler_container").addEventListener("click", clickMoney);
-  document.querySelector("#pengesedler_container").addEventListener("animationiteration", moneyFaldReset);
-  document.querySelector("#kat_brun_container").addEventListener("click", clickCat);
-  document.querySelector("#kat_brun_container").addEventListener("animationiteration", catFaldReset);
+  katBrunContainer.classList.add("pos1");
+  pengesedlerContainer.classList.add("pos4");
+  katBrunContainer.classList.add("fald1");
+  pengesedlerContainer.classList.add("fald2");
+  katBrunContainer.addEventListener("click", clickCat);
+  pengesedlerContainer.addEventListener("click", clickMoney);
+  pengesedlerContainer.addEventListener("animationiteration", moneyFaldReset);
+  katBrunContainer.addEventListener("click", clickCat);
+  katBrunContainer.addEventListener("animationiteration", catFaldReset);
 
   //lyt efter timeranimation er færdig
 }
@@ -42,22 +45,22 @@ function clickMoney() {
   document.querySelector("#point").textContent = points;
   //skriv point ud
   //afspil "kaching" lyd
-  document.querySelector("#pengesedler_container").classList.add("frys");
+  pengesedlerContainer.classList.add("frys");
   document.querySelector("#pengesedler_sprite").classList.add("forsvind1");
-  document.querySelector("#pengesedler_container").addEventListener("animationend", moneyClickReset);
+  pengesedlerContainer.addEventListener("animationend", moneyClickReset);
 
   //lyt efter spinning/rotate-fade animation er færdig
 }
 
 function moneyClickReset() {
   console.log("falde animation kører igen");
-  document.querySelector("#pengesedler_container").classList = "";
+  pengesedlerContainer.classList = "";
   document.querySelector("#pengesedler_sprite").classList = "";
   //vis element igen
-  document.querySelector("#pengesedler_container").classList.add("pos3");
+  pengesedlerContainer.classList.add("pos3");
 
-  document.querySelector("#pengesedler_container").offsetLeft;
-  document.querySelector("#pengesedler_container").classList.add("fald2");
+  pengesedlerContainer.offsetLeft;
+  pengesedlerContainer.classList.add("fald2");
   //genstart faldeanimationen
 }
 
@@ -81,19 +84,19 @@ function clickCat() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
   //afspil katte-hvæse lyd
-  document.querySelector("#kat_brun_container").classList.add("frys");
+  katBrunContainer.classList.add("frys");
   document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
   document.querySelector("#kat_brun_sprite").addEventListener("animationend", catClickReset);
 }
 function catClickReset() {
   console.log("Cat resetter position og kører igen");
-  document.querySelector("#kat_brun_container").classList = "";
+  katBrunContainer.classList = "";
   document.querySelector("#kat_brun_sprite").classList = "";
   //vis element igen
 
-  document.querySelector("#kat_brun_container").classList.add("pos2");
-  document.querySelector("#kat_brun_container").offsetLeft;
-  document.querySelector("#kat_brun_container").classList.add("fald2");
+  katBrunContainer.classList.add("pos2");
+  katBrunContainer.offsetLeft;
+  katBrunContainer.classList.add("fald2");
   //cat skal have ny random position
   //genstart faldeanimationen
 }
