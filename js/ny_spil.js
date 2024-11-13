@@ -18,6 +18,7 @@ function startSpillet() {
   console.log(points);
   liv = 3;
   console.log(liv);
+  document.querySelector("#score_board").textContent = points;
   //start timer -animation
   document.querySelector("#kat_brun_container").classList.add("pos1");
   document.querySelector("#pengesedler_container").classList.add("pos4");
