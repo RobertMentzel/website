@@ -2,6 +2,8 @@ let points;
 let points_text = "Points" + points;
 let liv;
 
+katRandomPos = Math.floor(Math.random() * 6) + 1;
+
 const katBrunContainer = document.querySelector("#kat_brun_container");
 const pengesedlerContainer = document.querySelector("#pengesedler_container");
 
@@ -25,7 +27,7 @@ function startSpillet() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
   //start timer -animation
-  katBrunContainer.classList.add("pos1");
+  katBrunContainer.classList.add("pos" + katRandomPos);
   pengesedlerContainer.classList.add("pos4");
   katBrunContainer.classList.add("fald1");
   pengesedlerContainer.classList.add("fald2");
@@ -43,7 +45,6 @@ function clickMoney() {
   points++;
   console.log(points);
   document.querySelector("#point").textContent = points;
-  //skriv point ud
   //afspil "kaching" lyd
   pengesedlerContainer.classList.add("frys");
   document.querySelector("#pengesedler_sprite").classList.add("forsvind1");
@@ -56,12 +57,10 @@ function moneyClickReset() {
   console.log("falde animation kører igen");
   pengesedlerContainer.classList = "";
   document.querySelector("#pengesedler_sprite").classList = "";
-  //vis element igen
   pengesedlerContainer.classList.add("pos3");
 
   pengesedlerContainer.offsetLeft;
   pengesedlerContainer.classList.add("fald2");
-  //genstart faldeanimationen
 }
 
 function moneyFaldReset() {
@@ -69,7 +68,6 @@ function moneyFaldReset() {
   points--;
   console.log(points);
   document.querySelector("#point").textContent = points;
-  //skriv point ud
   //afspil "TILL THIS DAY!" lyd
   //vis element igen
   //ny random position
@@ -92,10 +90,10 @@ function catClickReset() {
   console.log("Cat resetter position og kører igen");
   katBrunContainer.classList = "";
   document.querySelector("#kat_brun_sprite").classList = "";
-  //vis element igen
 
-  katBrunContainer.classList.add("pos2");
   katBrunContainer.offsetLeft;
+  katRandomPos = Math.floor(Math.random() * 6) + 1;
+  katBrunContainer.classList.add("pos" + katRandomPos);
   katBrunContainer.classList.add("fald2");
   //cat skal have ny random position
   //genstart faldeanimationen
@@ -103,8 +101,14 @@ function catClickReset() {
 
 function catFaldReset() {
   console.log("Cat er faldet 1 gang");
+  katBrunContainer.classList = "";
+  document.querySelector("#kat_brun_sprite").classList = "";
+
+  katBrunContainer.offsetLeft;
   //vis element igen
-  //cat skal have ny random position
+  katRandomPos = Math.floor(Math.random() * 6) + 1;
+  katBrunContainer.classList.add("pos" + katRandomPos);
+  katBrunContainer.classList.add("fald2");
   //genstart faldeanimationen
 }
 
