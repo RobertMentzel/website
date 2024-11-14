@@ -2,10 +2,9 @@ let points;
 let points_text = "Points" + points;
 let liv;
 
-katRandomPos = Math.floor(Math.random() * 6) + 1;
-pengeRandomPos = Math.floor(Math.random() * 6) + 1;
-
-randomDelay = Math.floor(Math.random() * 4) + 1;
+function nytRandom(max) {
+  return Math.floor(Math.random() * max) + 1;
+}
 
 const katBrunContainer = document.querySelector("#kat_brun_container");
 const pengesedlerContainer = document.querySelector("#pengesedler_container");
@@ -30,11 +29,11 @@ function startSpillet() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
   //start timer -animation
-  katBrunContainer.classList.add("pos" + katRandomPos);
-  pengesedlerContainer.classList.add("pos" + pengeRandomPos);
+  katBrunContainer.classList.add("pos" + nytRandom(6));
+  pengesedlerContainer.classList.add("pos" + nytRandom(6));
 
-  katBrunContainer.classList.add("delay" + randomDelay);
-  pengesedlerContainer.classList.add("delay" + randomDelay);
+  katBrunContainer.classList.add("delay" + nytRandom(4));
+  pengesedlerContainer.classList.add("delay" + nytRandom(4));
 
   katBrunContainer.classList.add("fald1");
   pengesedlerContainer.classList.add("fald2");
@@ -66,11 +65,9 @@ function moneyClickReset() {
   document.querySelector("#pengesedler_sprite").classList = "";
   pengesedlerContainer.offsetLeft;
 
-  pengeRandomPos = Math.floor(Math.random() * 6) + 1;
-  pengesedlerContainer.classList.add("pos" + pengeRandomPos);
+  pengesedlerContainer.classList.add("pos" + nytRandom(6));
 
-  randomDelay = Math.floor(Math.random() * 4) + 1;
-  pengesedlerContainer.classList.add("delay" + randomDelay);
+  pengesedlerContainer.classList.add("delay" + nytRandom(6));
 
   pengesedlerContainer.classList.add("fald2");
 }
@@ -85,8 +82,7 @@ function moneyFaldReset() {
   document.querySelector("#pengesedler_sprite").classList = "";
   pengesedlerContainer.offsetLeft;
 
-  pengeRandomPos = Math.floor(Math.random() * 6) + 1;
-  pengesedlerContainer.classList.add("pos" + pengeRandomPos);
+  pengesedlerContainer.classList.add("pos" + nytRandom(6));
   pengesedlerContainer.classList.add("fald2");
   //afspil "TILL THIS DAY!" lyd
   //vis element igen
@@ -110,11 +106,10 @@ function catClickReset() {
   document.querySelector("#kat_brun_sprite").classList = "";
 
   katBrunContainer.offsetLeft;
-  katRandomPos = Math.floor(Math.random() * 6) + 1;
-  katBrunContainer.classList.add("pos" + katRandomPos);
 
-  randomDelay = Math.floor(Math.random() * 4) + 1;
-  katBrunContainer.classList.add("delay" + randomDelay);
+  katBrunContainer.classList.add("pos" + nytRandom(6));
+
+  katBrunContainer.classList.add("delay" + nytRandom(4));
 
   katBrunContainer.classList.add("fald2");
   //cat skal have ny random position
@@ -128,8 +123,8 @@ function catFaldReset() {
 
   katBrunContainer.offsetLeft;
   //vis element igen
-  katRandomPos = Math.floor(Math.random() * 6) + 1;
-  katBrunContainer.classList.add("pos" + katRandomPos);
+
+  katBrunContainer.classList.add("pos" + nytRandom(6));
   katBrunContainer.classList.add("fald2");
   //genstart faldeanimationen
 }

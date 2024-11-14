@@ -105,6 +105,30 @@
   background-size: cover;
 }
 
+.kat1 {
+  background-image: url(../billeder/kat_brun.svg);
+}
+
+.kat2 {
+  background-image: url(../billeder/kat_grå.svg);
+}
+
+.kat3 {
+  background-image: url(../billeder/kat_hvid.svg);
+}
+
+.kat4 {
+  background-image: url(../billeder/kat_rød.svg);
+}
+
+.kat5 {
+  background-image: url(../billeder/kat_sort.svg);
+}
+
+.kat6 {
+  background-image: url(../billeder/kat_gråblå.svg);
+}
+
 /*  Herunder er ui elemnterne*/
 
 #game_ui {
