@@ -170,6 +170,22 @@
   left: 90%;
 }
 
+.delay1 {
+  animation-delay: 100ms;
+}
+
+.delay2 {
+  animation-delay: 500ms;
+}
+
+.delay3 {
+  animation-delay: 800ms;
+}
+
+.delay4 {
+  animation-delay: 1s;
+}
+
 #forgrund {
   width: 32.7%;
   aspect-ratio: 630.63/1083.24;
@@ -182,18 +198,18 @@
 
 .fald1 {
   animation-name: fald_kf;
-  animation-duration: 3s;
+  animation-duration: 2s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
-  animation-delay: 1s;
+  /* animation-delay: 1s; */
 }
 
 .fald2 {
   animation-name: fald_kf;
-  animation-duration: 3s;
+  animation-duration: 2s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
-  animation-delay: 2s;
+  /* animation-delay: 2s; */
 }
 
 @keyframes fald_kf {
@@ -206,38 +222,61 @@
 }
 
 .forsvind1 {
-  animation-name: forsvind_kf;
+  animation-name: forsvind1_kf;
   animation-duration: 500ms;
   animation-iteration-count: 1;
   animation-timing-function: linear;
   animation-fill-mode: both;
 }
 
-@keyframes forsvind_kf {
+@keyframes forsvind1_kf {
   0% {
     opacity: 1;
   }
 
+  50% {
+    scale: 200%;
+  }
+
   100% {
     opacity: 0;
+    rotate: 360deg;
+    scale: 20%;
+
+    filter: brightness(5) drop-shadow(10px 0 50px rgb(251, 255, 0));
   }
 }
 
 .forsvind2 {
-  animation-name: forsvind_kf;
-  animation-duration: 2s;
+  animation-name: forsvind2_kf;
+  animation-duration: 500ms;
   animation-iteration-count: 1;
   animation-timing-function: linear;
   animation-fill-mode: both;
 }
 
-@keyframes forsvind_kf {
+@keyframes forsvind2_kf {
   0% {
     opacity: 1;
   }
 
+  20% {
+    rotate: -30deg;
+    translate: 10px;
+  }
+
+  40% {
+    rotate: 30deg;
+    translate: -10px;
+  }
+
+  60% {
+    rotate: -50deg;
+  }
+
   100% {
     opacity: 0;
+    rotate: 50deg;
   }
 }
 
@@ -245,7 +284,7 @@
   animation-play-state: paused;
 }
 
-.drej {
+/* .drej {
   animation-name: drej_kf;
   animation-duration: 1s;
   animation-iteration-count: 1;
@@ -260,5 +299,6 @@
 
   100% {
     transform: rotate(360deg);
+    filter: brightness(0.4);
   }
-}
+} */

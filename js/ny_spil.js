@@ -5,6 +5,8 @@ let liv;
 katRandomPos = Math.floor(Math.random() * 6) + 1;
 pengeRandomPos = Math.floor(Math.random() * 6) + 1;
 
+randomDelay = Math.floor(Math.random() * 4) + 1;
+
 const katBrunContainer = document.querySelector("#kat_brun_container");
 const pengesedlerContainer = document.querySelector("#pengesedler_container");
 
@@ -30,6 +32,10 @@ function startSpillet() {
   //start timer -animation
   katBrunContainer.classList.add("pos" + katRandomPos);
   pengesedlerContainer.classList.add("pos" + pengeRandomPos);
+
+  katBrunContainer.classList.add("delay" + randomDelay);
+  pengesedlerContainer.classList.add("delay" + randomDelay);
+
   katBrunContainer.classList.add("fald1");
   pengesedlerContainer.classList.add("fald2");
   katBrunContainer.addEventListener("click", clickCat);
@@ -62,6 +68,9 @@ function moneyClickReset() {
 
   pengeRandomPos = Math.floor(Math.random() * 6) + 1;
   pengesedlerContainer.classList.add("pos" + pengeRandomPos);
+
+  randomDelay = Math.floor(Math.random() * 4) + 1;
+  pengesedlerContainer.classList.add("delay" + randomDelay);
 
   pengesedlerContainer.classList.add("fald2");
 }
@@ -103,6 +112,10 @@ function catClickReset() {
   katBrunContainer.offsetLeft;
   katRandomPos = Math.floor(Math.random() * 6) + 1;
   katBrunContainer.classList.add("pos" + katRandomPos);
+
+  randomDelay = Math.floor(Math.random() * 4) + 1;
+  katBrunContainer.classList.add("delay" + randomDelay);
+
   katBrunContainer.classList.add("fald2");
   //cat skal have ny random position
   //genstart faldeanimationen
