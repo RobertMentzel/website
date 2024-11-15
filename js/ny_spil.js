@@ -101,6 +101,10 @@ function clickCat() {
   liv--;
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
+
+  if (liv <= 0) {
+    stopSpillet();
+  }
   //afspil katte-hvæse lyd
   katBrunContainer.classList.add("frys");
   document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
@@ -138,13 +142,21 @@ function catFaldReset() {
 
 function stopSpillet() {
   console.log("stopSpillet");
+
+  if (points <= 0) {
+    console.log("you're trash kid");
+  } else if (points >= 3) {
+    console.log("YOU WON!");
+  } else {
+    console.log("TRY HARDER");
+  }
+
   //fjern alle animationer
   //fjern alle eventlisteners
   //tjek om jeg har mindre end 10 point
   //tjek om jeg har klikket på kat 3 gange
   //tjek om jeg har mere end 10 point
 }
-
 function gameOver1() {
   //afspil "DO BETTER" lyd
   //vis gameover1 skærm
