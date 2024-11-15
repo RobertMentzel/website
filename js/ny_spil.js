@@ -82,7 +82,6 @@ function moneyFaldReset() {
   points--;
   console.log(points);
   document.querySelector("#point").textContent = points;
-
   pengesedlerContainer.classList = "";
   document.querySelector("#pengesedler_sprite").classList = "";
   pengesedlerContainer.offsetLeft;
@@ -102,9 +101,9 @@ function clickCat() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
 
-  if (liv <= 0) {
-    stopSpillet();
-  }
+  // Tjek om liv stadig er 0 eller højere, før du skjuler et element
+  document.querySelector("#liv_pic" + liv).classList.add("hide");
+
   //afspil katte-hvæse lyd
   katBrunContainer.classList.add("frys");
   document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
@@ -125,6 +124,9 @@ function catClickReset() {
   katBrunContainer.addEventListener("mousedown", clickCat);
   //cat skal have ny random position
   //genstart faldeanimationen
+  if (liv <= 0) {
+    stopSpillet();
+  }
 }
 
 function catFaldReset() {

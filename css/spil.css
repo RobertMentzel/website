@@ -190,14 +190,43 @@
 #life_board {
   font-size: xx-large;
   width: 10%;
+  height: 10%;
   position: absolute;
-  top: 40%;
+  top: 35%;
   left: 1%;
   border: solid 10px black;
   background-image: url();
   background-size: cover;
 }
+#liv_pic0 {
+  position: absolute;
+  left: 0%;
+  width: 25%;
+  aspect-ratio: 645/585;
+  background-image: url(../billeder/1_liv.svg);
+  background-size: cover;
+}
 
+#liv_pic1 {
+  position: absolute;
+  left: 30%;
+  width: 25%;
+  aspect-ratio: 645/585;
+  background-image: url(../billeder/1_liv.svg);
+  background-size: cover;
+}
+#liv_pic2 {
+  position: absolute;
+  left: 60%;
+  width: 25%;
+  aspect-ratio: 645/585;
+  background-image: url(../billeder/1_liv.svg);
+  background-size: cover;
+}
+
+.hide {
+  opacity: 0;
+}
 /*herunder er positioner til kat og pengesedler*/
 .pos1 {
   left: 15%;
