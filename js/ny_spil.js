@@ -50,6 +50,7 @@ function startSpillet() {
 
 function clickMoney() {
   console.log("money er klikket");
+  pengesedlerContainer.removeEventListener("mousedown", clickMoney);
   points++;
   console.log(points);
   document.querySelector("#point").textContent = points;
@@ -72,6 +73,8 @@ function moneyClickReset() {
   pengesedlerContainer.classList.add("delay" + nytRandom(6));
 
   pengesedlerContainer.classList.add("fald2");
+
+  pengesedlerContainer.addEventListener("mousedown", clickMoney);
 }
 
 function moneyFaldReset() {
@@ -94,6 +97,7 @@ function moneyFaldReset() {
 
 function clickCat() {
   console.log("cat er klikket 1 gang");
+  katBrunContainer.removeEventListener("mousedown", clickCat);
   liv--;
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
@@ -114,6 +118,7 @@ function catClickReset() {
   katBrunContainer.classList.add("delay" + nytRandom(4));
 
   katBrunContainer.classList.add("fald2");
+  katBrunContainer.addEventListener("mousedown", clickCat);
   //cat skal have ny random position
   //genstart faldeanimationen
 }
