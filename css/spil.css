@@ -139,13 +139,42 @@
   left: 0;
 }
 
-#time_board {
-  width: 8%;
+#time_container {
   position: absolute;
-  top: 60%;
-  left: 5%;
-  background-image: url();
-  background-size: cover;
+  top: 50px;
+  width: 13%;
+  aspect-ratio: 30/6;
+  border: 5px solid black;
+  background-color: rgb(200, 200, 200);
+}
+
+#time_sprite {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform-origin: left;
+}
+
+.shrink {
+  animation-name: shrink_kf;
+  animation-duration: 10s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes shrink_kf {
+  0% {
+    transform: scaleX(1);
+    background-color: limegreen;
+  }
+  50% {
+    background-color: orange;
+  }
+  100% {
+    transform: scaleX(0);
+    background-color: red;
+  }
 }
 
 #score_board {

@@ -21,7 +21,7 @@ function sidenVises() {
 
 function startSpillet() {
   console.log("start spillet");
-  //skjul andre skærme
+  document.querySelector("#time_sprite").classList.add("shrink");
   points = 0;
   console.log(points);
   document.querySelector("#point").textContent = points;
@@ -42,6 +42,8 @@ function startSpillet() {
   pengesedlerContainer.addEventListener("animationiteration", moneyFaldReset);
   katBrunContainer.addEventListener("click", clickCat);
   katBrunContainer.addEventListener("animationiteration", catFaldReset);
+  //Når animationen er færdig kaldes stopSpillet()
+  document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
 
   //lyt efter timeranimation er færdig
 }
@@ -130,7 +132,7 @@ function catFaldReset() {
 }
 
 function stopSpillet() {
-  console.log("Spillets runde er over");
+  console.log("stopSpillet");
   //fjern alle animationer
   //fjern alle eventlisteners
   //tjek om jeg har mindre end 10 point
