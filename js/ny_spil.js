@@ -153,6 +153,12 @@ function stopSpillet() {
     console.log("TRY HARDER");
   }
 
+  pengesedlerContainer.classList = "";
+  pengesedlerContainer.firstElementChild.classList = "";
+
+  katBrunContainer.classList = "";
+  katBrunContainer.firstElementChild.classList = "";
+
   //fjern alle animationer
   //fjern alle eventlisteners
   //tjek om jeg har mindre end 10 point
