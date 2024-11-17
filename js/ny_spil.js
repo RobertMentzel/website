@@ -56,7 +56,7 @@ function clickMoney() {
   document.querySelector("#point").textContent = points;
   //afspil "kaching" lyd
   pengesedlerContainer.classList.add("frys");
-  document.querySelector("#pengesedler_sprite").classList.add("forsvind1");
+  pengesedlerContainer.firstElementChild.classList.add("forsvind1");
   pengesedlerContainer.addEventListener("animationend", moneyClickReset);
 
   //lyt efter spinning/rotate-fade animation er færdig
@@ -65,7 +65,7 @@ function clickMoney() {
 function moneyClickReset() {
   console.log("falde animation kører igen");
   pengesedlerContainer.classList = "";
-  document.querySelector("#pengesedler_sprite").classList = "";
+  pengesedlerContainer.firstElementChild.classList = "";
   pengesedlerContainer.offsetLeft;
 
   pengesedlerContainer.classList.add("pos" + nytRandom(6));
@@ -83,7 +83,7 @@ function moneyFaldReset() {
   console.log(points);
   document.querySelector("#point").textContent = points;
   pengesedlerContainer.classList = "";
-  document.querySelector("#pengesedler_sprite").classList = "";
+  pengesedlerContainer.firstElementChild.classList = "";
   pengesedlerContainer.offsetLeft;
 
   pengesedlerContainer.classList.add("pos" + nytRandom(6));
@@ -106,13 +106,13 @@ function clickCat() {
 
   //afspil katte-hvæse lyd
   katBrunContainer.classList.add("frys");
-  document.querySelector("#kat_brun_sprite").classList.add("forsvind2");
-  document.querySelector("#kat_brun_sprite").addEventListener("animationend", catClickReset);
+  katBrunContainer.firstElementChild.classList.add("forsvind2");
+  katBrunContainer.addEventListener("animationend", catClickReset);
 }
 function catClickReset() {
   console.log("Cat resetter position og kører igen");
   katBrunContainer.classList = "";
-  document.querySelector("#kat_brun_sprite").classList = "";
+  katBrunContainer.firstElementChild.classList = "";
 
   katBrunContainer.offsetLeft;
 
@@ -132,7 +132,7 @@ function catClickReset() {
 function catFaldReset() {
   console.log("Cat er faldet 1 gang");
   katBrunContainer.classList = "";
-  document.querySelector("#kat_brun_sprite").classList = "";
+  katBrunContainer.firstElementChild.classList = "";
 
   katBrunContainer.offsetLeft;
   //vis element igen
