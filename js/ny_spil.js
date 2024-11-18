@@ -184,6 +184,12 @@ function stopSpillet() {
   katBrunContainer1.classList = "";
   katBrunContainer1.firstElementChild.classList = "";
 
+  pengesedlerContainer2.classList = "";
+  pengesedlerContainer2.firstElementChild.classList = "";
+
+  katBrunContainer2.classList = "";
+  katBrunContainer2.firstElementChild.classList = "";
+
   //fjern alle animationer
   //fjern alle eventlisteners
   //tjek om jeg har mindre end 10 point
