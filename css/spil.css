@@ -92,7 +92,7 @@
   background-size: cover;
 }
 
-#kat_brun_container {
+#kat_brun_container1 {
   width: 10%;
   aspect-ratio: 257.23/272.11;
   position: absolute;
@@ -100,7 +100,22 @@
   z-index: 9;
 }
 
-#kat_brun_sprite {
+#kat_brun_sprite1 {
+  width: 100%;
+  height: 100%;
+  background-image: url(../billeder/kat_brun.svg);
+  background-size: cover;
+}
+
+#kat_brun_container2 {
+  width: 10%;
+  aspect-ratio: 257.23/272.11;
+  position: absolute;
+  top: -20%;
+  z-index: 9;
+}
+
+#kat_brun_sprite2 {
   width: 100%;
   height: 100%;
   background-image: url(../billeder/kat_brun.svg);

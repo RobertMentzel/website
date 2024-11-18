@@ -6,7 +6,8 @@ function nytRandom(max) {
   return Math.floor(Math.random() * max) + 1;
 }
 
-const katBrunContainer = document.querySelector("#kat_brun_container");
+const katBrunContainer1 = document.querySelector("#kat_brun_container1");
+const katBrunContainer2 = document.querySelector("#kat_brun_container2");
 const pengesedlerContainer1 = document.querySelector("#pengesedler_container1");
 
 const pengesedlerContainer2 = document.querySelector("#pengesedler_container2");
@@ -31,19 +32,19 @@ function startSpillet() {
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
   //start timer -animation
-  katBrunContainer.classList.add("pos" + nytRandom(6));
-  this.classList.add("pos" + nytRandom(6));
+  katBrunContainer1.classList.add("pos" + nytRandom(6));
+  pengesedlerContainer1.classList.add("pos" + nytRandom(6));
 
-  katBrunContainer.classList.add("delay" + nytRandom(4));
-  this.classList.add("delay" + nytRandom(4));
+  katBrunContainer1.classList.add("delay" + nytRandom(4));
+  pengesedlerContainer1.classList.add("delay" + nytRandom(4));
 
-  katBrunContainer.classList.add("fald1");
-  this.classList.add("fald2");
-  katBrunContainer.addEventListener("mousedown", clickCat);
-  this.addEventListener("mousedown", clickMoney);
-  this.addEventListener("animationiteration", moneyFaldReset);
-  katBrunContainer.addEventListener("mousedown", clickCat);
-  katBrunContainer.addEventListener("animationiteration", catFaldReset);
+  katBrunContainer1.classList.add("fald1");
+  pengesedlerContainer1.classList.add("fald2");
+  katBrunContainer1.addEventListener("mousedown", clickCat);
+  pengesedlerContainer1.addEventListener("mousedown", clickMoney);
+  pengesedlerContainer1.addEventListener("animationiteration", moneyFaldReset);
+  katBrunContainer1.addEventListener("mousedown", clickCat);
+  katBrunContainer1.addEventListener("animationiteration", catFaldReset);
   //Når animationen er færdig kaldes stopSpillet()
   document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
 
@@ -98,7 +99,7 @@ function moneyFaldReset() {
 
 function clickCat() {
   console.log("cat er klikket 1 gang");
-  katBrunContainer.removeEventListener("mousedown", clickCat);
+  this.removeEventListener("mousedown", clickCat);
   liv--;
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
@@ -107,23 +108,23 @@ function clickCat() {
   document.querySelector("#liv_pic" + liv).classList.add("hide");
 
   //afspil katte-hvæse lyd
-  katBrunContainer.classList.add("frys");
-  katBrunContainer.firstElementChild.classList.add("forsvind2");
-  katBrunContainer.addEventListener("animationend", catClickReset);
+  this.classList.add("frys");
+  this.firstElementChild.classList.add("forsvind2");
+  this.addEventListener("animationend", catClickReset);
 }
 function catClickReset() {
   console.log("Cat resetter position og kører igen");
-  katBrunContainer.classList = "";
-  katBrunContainer.firstElementChild.classList = "";
+  this.classList = "";
+  this.firstElementChild.classList = "";
 
-  katBrunContainer.offsetLeft;
+  this.offsetLeft;
 
-  katBrunContainer.classList.add("pos" + nytRandom(6));
+  this.classList.add("pos" + nytRandom(6));
 
-  katBrunContainer.classList.add("delay" + nytRandom(4));
+  this.classList.add("delay" + nytRandom(4));
 
-  katBrunContainer.classList.add("fald2");
-  katBrunContainer.addEventListener("mousedown", clickCat);
+  this.classList.add("fald2");
+  this.addEventListener("mousedown", clickCat);
   //cat skal have ny random position
   //genstart faldeanimationen
   if (liv <= 0) {
@@ -133,14 +134,14 @@ function catClickReset() {
 
 function catFaldReset() {
   console.log("Cat er faldet 1 gang");
-  katBrunContainer.classList = "";
-  katBrunContainer.firstElementChild.classList = "";
+  this.classList = "";
+  this.firstElementChild.classList = "";
 
-  katBrunContainer.offsetLeft;
+  this.offsetLeft;
   //vis element igen
 
-  katBrunContainer.classList.add("pos" + nytRandom(6));
-  katBrunContainer.classList.add("fald2");
+  this.classList.add("pos" + nytRandom(6));
+  this.classList.add("fald2");
   //genstart faldeanimationen
 }
 
@@ -155,11 +156,11 @@ function stopSpillet() {
     console.log("TRY HARDER");
   }
 
-  this.classList = "";
-  this.firstElementChild.classList = "";
+  pengesedlerContainer1.classList = "";
+  pengesedlerContainer1.firstElementChild.classList = "";
 
-  katBrunContainer.classList = "";
-  katBrunContainer.firstElementChild.classList = "";
+  katBrunContainer1.classList = "";
+  katBrunContainer1.firstElementChild.classList = "";
 
   //fjern alle animationer
   //fjern alle eventlisteners
