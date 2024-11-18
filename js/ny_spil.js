@@ -99,7 +99,9 @@ function moneyClickReset() {
 
 function moneyFaldReset() {
   console.log("money er faldet 1 gang");
-  points--;
+  if (points > 0) {
+    points--;
+  }
   console.log(points);
   document.querySelector("#point").textContent = points;
   this.classList = "";
