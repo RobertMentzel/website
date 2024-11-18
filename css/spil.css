@@ -75,7 +75,8 @@
   background-size: cover;
 }
 
-#pengesedler_container {
+#pengesedler_container1,
+#pengesedler_container2 {
   width: 10%;
   aspect-ratio: 200/209.56;
   position: absolute;
@@ -83,7 +84,8 @@
   z-index: 10;
 }
 
-#pengesedler_sprite {
+#pengesedler_sprite1,
+#pengesedler_sprite2 {
   width: 100%;
   height: 100%;
   background-image: url(../billeder/pengesedler.svg);
