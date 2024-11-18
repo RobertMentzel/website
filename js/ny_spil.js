@@ -45,6 +45,20 @@ function startSpillet() {
   pengesedlerContainer1.addEventListener("animationiteration", moneyFaldReset);
   katBrunContainer1.addEventListener("mousedown", clickCat);
   katBrunContainer1.addEventListener("animationiteration", catFaldReset);
+
+  katBrunContainer2.classList.add("pos" + nytRandom(6));
+  pengesedlerContainer2.classList.add("pos" + nytRandom(6));
+
+  katBrunContainer2.classList.add("delay" + nytRandom(4));
+  pengesedlerContainer2.classList.add("delay" + nytRandom(4));
+
+  katBrunContainer2.classList.add("fald1");
+  pengesedlerContainer2.classList.add("fald2");
+  katBrunContainer2.addEventListener("mousedown", clickCat);
+  pengesedlerContainer2.addEventListener("mousedown", clickMoney);
+  pengesedlerContainer2.addEventListener("animationiteration", moneyFaldReset);
+  katBrunContainer2.addEventListener("mousedown", clickCat);
+  katBrunContainer2.addEventListener("animationiteration", catFaldReset);
   //Når animationen er færdig kaldes stopSpillet()
   document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
 
