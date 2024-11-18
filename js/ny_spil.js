@@ -52,6 +52,7 @@ function startSpillet() {
   katBrunContainer2.classList.add("delay" + nytRandom(4));
   pengesedlerContainer2.classList.add("delay" + nytRandom(4));
 
+  katBrunContainer1.firstElementChild.classList.add("kat" + nytRandom(6));
   katBrunContainer2.firstElementChild.classList.add("kat" + nytRandom(6));
 
   katBrunContainer2.classList.add("fald1");
