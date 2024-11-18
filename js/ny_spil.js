@@ -52,6 +52,8 @@ function startSpillet() {
   katBrunContainer2.classList.add("delay" + nytRandom(4));
   pengesedlerContainer2.classList.add("delay" + nytRandom(4));
 
+  katBrunContainer2.firstElementChild.classList.add("kat" + nytRandom(6));
+
   katBrunContainer2.classList.add("fald1");
   pengesedlerContainer2.classList.add("fald2");
   katBrunContainer2.addEventListener("mousedown", clickCat);
@@ -105,6 +107,7 @@ function moneyFaldReset() {
 
   this.classList.add("pos" + nytRandom(6));
   this.classList.add("fald2");
+  this.classList.add("delay" + nytRandom(4));
   //afspil "TILL THIS DAY!" lyd
   //vis element igen
   //ny random position
@@ -137,6 +140,8 @@ function catClickReset() {
 
   this.classList.add("delay" + nytRandom(4));
 
+  this.firstElementChild.classList.add("kat" + nytRandom(6));
+
   this.classList.add("fald2");
   this.addEventListener("mousedown", clickCat);
   //cat skal have ny random position
@@ -156,6 +161,8 @@ function catFaldReset() {
 
   this.classList.add("pos" + nytRandom(6));
   this.classList.add("fald2");
+  this.classList.add("delay" + nytRandom(4));
+  this.firstElementChild.classList.add("kat" + nytRandom(6));
   //genstart faldeanimationen
 }
 
