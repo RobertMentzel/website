@@ -19,11 +19,14 @@ function sidenVises() {
   //skjul andre skærme
   //vis startskærm
   //gør startknap klikbar
-  startSpillet();
+
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#startbutton_container").addEventListener("click", startSpillet);
 }
 
 function startSpillet() {
   console.log("start spillet");
+  document.querySelector("#start").classList.add("hide");
   document.querySelector("#time_sprite").classList.add("shrink");
   points = 0;
   console.log(points);
@@ -179,6 +182,7 @@ function stopSpillet() {
   } else {
     console.log("TRY HARDER");
   }
+  document.querySelector("#game_over").classList.remove("hide");
 
   pengesedlerContainer1.classList = "";
   pengesedlerContainer1.firstElementChild.classList = "";
