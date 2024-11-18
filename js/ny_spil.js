@@ -21,12 +21,16 @@ function sidenVises() {
   //gør startknap klikbar
 
   document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#level_complete").classList.add("hide");
   document.querySelector("#startbutton_container").addEventListener("click", startSpillet);
 }
 
 function startSpillet() {
   console.log("start spillet");
   document.querySelector("#start").classList.add("hide");
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#level_complete").classList.add("hide");
+
   document.querySelector("#time_sprite").classList.add("shrink");
   points = 0;
   console.log(points);
@@ -66,6 +70,10 @@ function startSpillet() {
   katBrunContainer2.addEventListener("mousedown", clickCat);
   katBrunContainer2.addEventListener("animationiteration", catFaldReset);
   //Når animationen er færdig kaldes stopSpillet()
+  if (liv <= 0) {
+    gameOver1();
+  }
+
   document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
 
   //lyt efter timeranimation er færdig
@@ -153,7 +161,7 @@ function catClickReset() {
   //cat skal have ny random position
   //genstart faldeanimationen
   if (liv <= 0) {
-    stopSpillet();
+    gameOver1();
   }
 }
 
@@ -182,7 +190,11 @@ function stopSpillet() {
   } else {
     console.log("TRY HARDER");
   }
-  document.querySelector("#game_over").classList.remove("hide");
+
+  document.querySelector("#level_complete").classList.remove("hide");
+  document.querySelector("#retry_container").addEventListener("click", startSpillet);
+
+  document.querySelector("#time_sprite").classList.remove("shrink");
 
   pengesedlerContainer1.classList = "";
   pengesedlerContainer1.firstElementChild.classList = "";
@@ -203,6 +215,22 @@ function stopSpillet() {
   //tjek om jeg har mere end 10 point
 }
 function gameOver1() {
+  document.querySelector("#game_over").classList.remove("hide");
+  document.querySelector("#retry_container").addEventListener("click", startSpillet);
+
+  document.querySelector("#time_sprite").classList.remove("shrink");
+
+  pengesedlerContainer1.classList = "";
+  pengesedlerContainer1.firstElementChild.classList = "";
+
+  katBrunContainer1.classList = "";
+  katBrunContainer1.firstElementChild.classList = "";
+
+  pengesedlerContainer2.classList = "";
+  pengesedlerContainer2.firstElementChild.classList = "";
+
+  katBrunContainer2.classList = "";
+  katBrunContainer2.firstElementChild.classList = "";
   //afspil "DO BETTER" lyd
   //vis gameover1 skærm
   //gør "Try again" og "main menu" knap klikbar
