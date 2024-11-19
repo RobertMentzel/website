@@ -49,7 +49,7 @@
   background-size: cover;
 }
 
-#retry_container {
+#retry_container1 {
   width: 20%;
   aspect-ratio: 370/141.29;
   position: absolute;
@@ -57,7 +57,22 @@
   left: 50%;
 }
 
-#retry_sprite {
+#retry_sprite1 {
+  width: 100%;
+  height: 100%;
+  background-image: url(../billeder/retry_button.svg);
+  background-size: cover;
+}
+
+#retry_container2 {
+  width: 20%;
+  aspect-ratio: 370/141.29;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+}
+
+#retry_sprite2 {
   width: 100%;
   height: 100%;
   background-image: url(../billeder/retry_button.svg);
@@ -192,10 +207,10 @@
 
 #time_container {
   position: absolute;
-  top: 50px;
+  top: 10%;
   width: 13%;
   aspect-ratio: 30/6;
-  border: 1cqw solid black;
+  border: 0.4cqw solid black;
   background-color: rgb(200, 200, 200);
 }
 

@@ -38,6 +38,7 @@ function startSpillet() {
   liv = 3;
   console.log(liv);
   document.querySelector("#liv").textContent = liv;
+
   //start timer -animation
   katBrunContainer1.classList.add("pos" + nytRandom(6));
   pengesedlerContainer1.classList.add("pos" + nytRandom(6));
@@ -71,7 +72,7 @@ function startSpillet() {
   katBrunContainer2.addEventListener("animationiteration", catFaldReset);
   //Når animationen er færdig kaldes stopSpillet()
   if (liv <= 0) {
-    gameOver1();
+    gameOver2();
   }
 
   document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
@@ -161,7 +162,7 @@ function catClickReset() {
   //cat skal have ny random position
   //genstart faldeanimationen
   if (liv <= 0) {
-    gameOver1();
+    gameOver2();
   }
 }
 
@@ -182,19 +183,18 @@ function catFaldReset() {
 
 function stopSpillet() {
   console.log("stopSpillet");
-
-  if (points <= 0) {
+  if (points <= 4) {
     console.log("you're trash kid");
-  } else if (points >= 3) {
+    gameOver1();
+  } else if (points >= 5) {
     console.log("YOU WON!");
-  } else {
-    console.log("TRY HARDER");
+    levelComplete();
   }
 
-  document.querySelector("#level_complete").classList.remove("hide");
-  document.querySelector("#retry_container").addEventListener("click", startSpillet);
-
-  document.querySelector("#time_sprite").classList.remove("shrink");
+  document.querySelector("#time_sprite").classList = "";
+  document.querySelector("#liv_pic1").classList = "";
+  document.querySelector("#liv_pic2").classList = "";
+  document.querySelector("#liv_pic0").classList = "";
 
   pengesedlerContainer1.classList = "";
   pengesedlerContainer1.firstElementChild.classList = "";
@@ -215,10 +215,24 @@ function stopSpillet() {
   //tjek om jeg har mere end 10 point
 }
 function gameOver1() {
+  console.log("DO BETTER");
   document.querySelector("#game_over").classList.remove("hide");
-  document.querySelector("#retry_container").addEventListener("click", startSpillet);
+  document.querySelector("#retry_container1").addEventListener("click", startSpillet);
 
-  document.querySelector("#time_sprite").classList.remove("shrink");
+  //afspil "DO BETTER" lyd
+  //vis gameover1 skærm
+  //gør "Try again" og "main menu" knap klikbar
+}
+
+function gameOver2() {
+  console.log("You got cancelled for punching cats");
+  document.querySelector("#game_over").classList.remove("hide");
+  document.querySelector("#retry_container1").addEventListener("click", startSpillet);
+
+  document.querySelector("#time_sprite").classList = "";
+  document.querySelector("#liv_pic1").classList = "";
+  document.querySelector("#liv_pic2").classList = "";
+  document.querySelector("#liv_pic0").classList = "";
 
   pengesedlerContainer1.classList = "";
   pengesedlerContainer1.firstElementChild.classList = "";
@@ -231,18 +245,15 @@ function gameOver1() {
 
   katBrunContainer2.classList = "";
   katBrunContainer2.firstElementChild.classList = "";
-  //afspil "DO BETTER" lyd
-  //vis gameover1 skærm
-  //gør "Try again" og "main menu" knap klikbar
-}
-
-function gameOver2() {
   //afspil "CANCEL THIS MENACE" lyd
   //vis gameover2 skærm
   //gør "Try again" og "main menu" knap klikbar
 }
 
 function levelComplete() {
+  document.querySelector("#level_complete").classList.remove("hide");
+  document.querySelector("#retry_container2").addEventListener("click", startSpillet);
+
   //afspil "Money Mayweather" lyd
   //vis winning screen
   //gør "Play again" og "Main menu" knap klikbar
