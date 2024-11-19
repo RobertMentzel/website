@@ -217,7 +217,7 @@ function stopSpillet() {
 function gameOver1() {
   console.log("DO BETTER");
   document.querySelector("#game_over").classList.remove("hide");
-  document.querySelector("#retry_container1").addEventListener("click", startSpillet);
+  document.querySelector("#retry_container").addEventListener("click", startSpillet);
 
   //afspil "DO BETTER" lyd
   //vis gameover1 skærm
@@ -227,7 +227,7 @@ function gameOver1() {
 function gameOver2() {
   console.log("You got cancelled for punching cats");
   document.querySelector("#game_over").classList.remove("hide");
-  document.querySelector("#retry_container1").addEventListener("click", startSpillet);
+  document.querySelector("#retry_container").addEventListener("click", startSpillet);
 
   document.querySelector("#time_sprite").classList = "";
   document.querySelector("#liv_pic1").classList = "";
@@ -252,7 +252,7 @@ function gameOver2() {
 
 function levelComplete() {
   document.querySelector("#level_complete").classList.remove("hide");
-  document.querySelector("#retry_container2").addEventListener("click", startSpillet);
+  document.querySelector("#play_again_container").addEventListener("click", startSpillet);
 
   //afspil "Money Mayweather" lyd
   //vis winning screen
