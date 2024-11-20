@@ -19,7 +19,7 @@ function sidenVises() {
   //skjul andre skærme
   //vis startskærm
   //gør startknap klikbar
-
+  document.querySelector("#start").classList.remove("hide");
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
   document.querySelector("#startbutton_container").addEventListener("click", startSpillet);
@@ -228,6 +228,7 @@ function gameOver1() {
   document.querySelector("#sad").play();
   document.querySelector("#game_over").classList.remove("hide");
   document.querySelector("#retry_container").addEventListener("click", startSpillet);
+  document.querySelector("#back_to_menu_container").addEventListener("click", sidenVises);
 
   //afspil "DO BETTER" lyd
   //vis gameover1 skærm
@@ -241,6 +242,7 @@ function gameOver2() {
   document.querySelector("#wilder").play();
   document.querySelector("#game_over").classList.remove("hide");
   document.querySelector("#retry_container").addEventListener("click", startSpillet);
+  document.querySelector("#back_to_menu_container").addEventListener("click", sidenVises);
 
   document.querySelector("#time_sprite").classList = "";
   document.querySelector("#liv_pic1").classList = "";
@@ -264,6 +266,7 @@ function gameOver2() {
 }
 
 function levelComplete() {
+  console.log("du har vundet");
   document.querySelector("#mayweather").volume = 1;
   document.querySelector("#mayweather").currentTime = 0;
   document.querySelector("#mayweather").play();
