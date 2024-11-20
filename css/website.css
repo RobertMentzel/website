@@ -74,6 +74,12 @@ h1 {
   border: 1px solid black;
 }
 
+#billede_tekst {
+  margin-top: 0;
+  margin-bottom: 50px;
+  font-size: small;
+}
+
 @media (min-width: 800px) {
   /*herunder er forsidens specifikke css*/
   #forside {
