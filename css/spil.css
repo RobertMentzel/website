@@ -28,7 +28,7 @@
   width: 20%;
   aspect-ratio: 253/125.55;
   position: absolute;
-  top: 80%;
+  top: 75%;
   left: 40%;
 }
 
@@ -37,6 +37,26 @@
   height: 100%;
   background-image: url(../billeder/playbutton.svg);
   background-size: cover;
+}
+
+.moving {
+  animation-name: moving_kf;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes moving_kf {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
 }
 
 #game_over {
@@ -76,6 +96,21 @@
   width: 100%;
   height: 100%;
   background-image: url(../billeder/play_again_button.svg);
+  background-size: cover;
+}
+
+#back_to_menu_container2 {
+  width: 30%;
+  aspect-ratio: 499.7/124.41;
+  position: absolute;
+  top: 40%;
+  left: 45%;
+}
+
+#back_to_menu_sprite2 {
+  width: 100%;
+  height: 100%;
+  background-image: url(../billeder/back_to_menu_button.svg);
   background-size: cover;
 }
 
