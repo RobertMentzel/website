@@ -82,6 +82,10 @@ function startSpillet() {
 
 function clickMoney() {
   console.log("money er klikket");
+  document.querySelector("#kaching").volume = 1;
+  document.querySelector("#kaching").currentTime = 0;
+  document.querySelector("#kaching").play();
+
   this.removeEventListener("mousedown", clickMoney);
   points++;
   console.log(points);
