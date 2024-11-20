@@ -16,6 +16,10 @@ window.addEventListener("load", sidenVises);
 
 function sidenVises() {
   console.log("siden vises");
+  document.querySelector("#mayweather").pause();
+  document.querySelector("#sad").pause();
+  document.querySelector("#wilder").pause();
+
   //skjul andre skærme
   //vis startskærm
   //gør startknap klikbar
@@ -27,6 +31,9 @@ function sidenVises() {
 
 function startSpillet() {
   console.log("start spillet");
+  document.querySelector("#mayweather").pause();
+  document.querySelector("#sad").pause();
+  document.querySelector("#wilder").pause();
   document.querySelector("#start").classList.add("hide");
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
