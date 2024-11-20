@@ -4,22 +4,48 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ultimate Boxing Career</title>
-    <link rel="stylesheet" href="css/forside.css" />
+    <link rel="stylesheet" href="css/website.css" />
     <link
       rel="icon"
       type="image/svg+xml"
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22256%22 height=%22256%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ff0003%22></rect><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2274%22>🥊</text></svg>"
     />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Manjari:wght@100;400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Vina+Sans&display=swap");
+    </style>
   </head>
   <body>
+    <header>
+      <nav>
+        <a href="index.html">Forside</a><a href="spil.html">Spil</a><a href="grafik.html">Grafik</a
+        ><a href="teknik.html">Teknik</a><a href="assets.html">Assets</a>
+      </nav>
+    </header>
     <main>
-      <div id="forside">
-        <div id="forside_background"></div>
-
-        <div id="startbutton_container">
-          <div id="startbutton_sprite"><a href="spil.html"></a></div>
+      <h1>Forside</h1>
+      <section id="forside">
+        <div id="forside_billede">
+          <img src="billeder/forsidebillede.webp" alt="forside" />
         </div>
-      </div>
+        <div id="informationer">
+          <h2>Beskrivelse af spillet</h2>
+          <p>
+            Dette er et spil, der handler om at blive en rig proffesionel bokser. Derfor er det klart, at man skal være
+            opmærksom på, når der er mulighed for at skaffe penge. Samtidig skal man huske, at det er en verden med et
+            kæmpe netværk med internettet og man skal passe på med at gøre forkerte ting, fordi så kan det hurtigt blive
+            et problem for sin karriere. Det er her, hvor man som proffesionel atlet skal huske, at selvom man er en
+            bokser, så må man ikke slå på hvad som helst. Det er kun pengene du er efter, og derfor skal du undgå at slå
+            på katte, ellers kan du blive CANCELLED!!
+          </p>
+          <h3>Specifikationer/regler:</h3>
+          <ul>
+            <li>Man skal have 10 point for at vinde (klik på pengene)</li>
+            <li>Man har 3 liv (undgå kattene)</li>
+            <li>Spillet har en timer på 10 sekunder per runde</li>
+          </ul>
+        </div>
+      </section>
     </main>
+    <footer>Lavet af Sebastian Robert Mentzel</footer>
   </body>
 </html>
