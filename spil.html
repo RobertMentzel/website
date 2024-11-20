@@ -41,7 +41,7 @@
           <div id="forgrund"></div>
         </div>
         <div id="game_ui">
-          <div id="score_board">Points: <span id="point">0</span></div>
+          <div id="score_board">Points: <span id="point"></span></div>
           <div id="life_board">
             Lives: <span id="liv">0</span>
             <div id="liv_pic0"></div>
@@ -65,7 +65,7 @@
       <div id="game_over">
         <audio src="lyde/wilder.mp4" id="wilder" controls></audio>
         <audio src="lyde/sad.mp4" id="sad" controls></audio>
-
+        <p class="points_text">YOU GOT <span id="game_over_point"></span> POINTS!</p>
         <div id="retry_container" class="moving">
           <div id="retry_sprite"></div>
         </div>
@@ -75,8 +75,12 @@
       </div>
       <div id="level_complete">
         <audio src="lyde/mayweather.mp3" id="mayweather" controls></audio>
+        <p class="points_text">YOU GOT <span id="game_over_point2"></span> POINTS!</p>
         <div id="play_again_container" class="moving">
           <div id="play_again_sprite"></div>
+        </div>
+        <div id="back_to_menu_container2">
+          <div id="back_to_menu_sprite2"></div>
         </div>
       </div>
     </div>
