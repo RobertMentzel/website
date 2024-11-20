@@ -17,6 +17,7 @@ footer {
   justify-content: space-around;
   background-color: rgb(253, 45, 45);
   padding: 20px;
+  border: 1px solid black;
 }
 
 a:hover {
@@ -37,8 +38,17 @@ a {
   font-weight: 300;
   font-style: normal;
 }
+h1 {
+  margin: 0;
+}
 
-h2,
+h2 {
+  font-family: "Manjari", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 150px;
+}
+
 h3 {
   font-family: "Manjari", sans-serif;
   font-weight: 500;
@@ -50,6 +60,18 @@ h1 {
   font-family: "Vina Sans", serif;
   font-weight: 300;
   font-style: normal;
+}
+#grafik {
+  margin: 5px;
+  background-color: white;
+}
+
+#grafik h3 {
+  margin-top: 50px;
+}
+
+#grafik img {
+  border: 1px solid black;
 }
 
 @media (min-width: 800px) {
