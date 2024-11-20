@@ -203,10 +203,10 @@ function catFaldReset() {
 
 function stopSpillet() {
   console.log("stopSpillet");
-  if (points <= 4) {
+  if (points <= 9) {
     console.log("you're trash kid");
     gameOver2();
-  } else if (points >= 5) {
+  } else if (points >= 10) {
     console.log("YOU WON!");
     levelComplete();
   }
