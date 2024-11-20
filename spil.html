@@ -5,97 +5,106 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ultimate Boxing Career</title>
     <link rel="stylesheet" href="css/spil.css" />
+    <link rel="stylesheet" href="css/website.css" />
     <link
       rel="icon"
       type="image/svg+xml"
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22256%22 height=%22256%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ff0003%22></rect><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2274%22>🥊</text></svg>"
     />
   </head>
-  <body>
-    <header><a href="grafik.html">grafik</a><a href="teknik.html">teknik</a><a href="assets.html">assets</a></header>
-    <div id="screen">
-      <div id="game">
-        <div id="game_background"></div>
-        <div id="game_elements">
-          <div id="stinksvamp_container">
-            <div id="stinksvamp_sprite"></div>
-          </div>
+  <body id="spilsiden">
+    <header>
+      <nav>
+        <a href="index.html">Forside</a><a href="spil.html">Spil</a><a href="grafik.html">Grafik</a
+        ><a href="teknik.html">Teknik</a><a href="assets.html">Assets</a>
+      </nav>
+    </header>
+    <main>
+      <div id="screen">
+        <div id="game">
+          <div id="game_background"></div>
+          <div id="game_elements">
+            <div id="stinksvamp_container">
+              <div id="stinksvamp_sprite"></div>
+            </div>
 
-          <div id="pengesedler_container1">
-            <div id="pengesedler_sprite1"></div>
-          </div>
+            <div id="pengesedler_container1">
+              <div id="pengesedler_sprite1"></div>
+            </div>
 
-          <div id="kat_brun_container1" class="">
-            <div id="kat_brun_sprite1" class=""></div>
-          </div>
+            <div id="kat_brun_container1" class="">
+              <div id="kat_brun_sprite1" class=""></div>
+            </div>
 
-          <div id="pengesedler_container2">
-            <div id="pengesedler_sprite2"></div>
-          </div>
+            <div id="pengesedler_container2">
+              <div id="pengesedler_sprite2"></div>
+            </div>
 
-          <div id="kat_brun_container2" class="">
-            <div id="kat_brun_sprite2" class=""></div>
-          </div>
-        </div>
-        <div id="game_foreground">
-          <div id="forgrund"></div>
-        </div>
-        <div id="game_ui">
-          <div id="score_board">Points: <span id="point"></span></div>
-          <div id="life_board">
-            Lives: <span id="liv">0</span>
-            <div id="liv_pic0"></div>
-            <div id="liv_pic1"></div>
-            <div id="liv_pic2"></div>
-          </div>
-          <div id="time_board">
-            <div id="time_container">
-              <div id="time_sprite" class=""></div>
+            <div id="kat_brun_container2" class="">
+              <div id="kat_brun_sprite2" class=""></div>
             </div>
           </div>
+          <div id="game_foreground">
+            <div id="forgrund"></div>
+          </div>
+          <div id="game_ui">
+            <div id="score_board">Points: <span id="point"></span></div>
+            <div id="life_board">
+              Lives: <span id="liv">0</span>
+              <div id="liv_pic0"></div>
+              <div id="liv_pic1"></div>
+              <div id="liv_pic2"></div>
+            </div>
+            <div id="time_board">
+              <div id="time_container">
+                <div id="time_sprite" class=""></div>
+              </div>
+            </div>
+          </div>
+          <audio src="lyde/kaching.mp3" id="kaching"></audio>
+          <audio src="lyde/hissing.mp3" id="hvæs"></audio>
         </div>
-        <audio src="lyde/kaching.mp3" id="kaching"></audio>
-        <audio src="lyde/hissing.mp3" id="hvæs"></audio>
-      </div>
-      <div id="start">
-        <div id="startbutton_container" class="moving">
-          <div id="startbutton_sprite"><a href="spil.html"></a></div>
+        <div id="start">
+          <div id="startbutton_container" class="moving">
+            <div id="startbutton_sprite"><a href="spil.html"></a></div>
+          </div>
         </div>
-      </div>
-      <div id="game_over">
-        <audio src="lyde/wilder.mp4" id="wilder"></audio>
-        <audio src="lyde/sad.mp4" id="sad"></audio>
-        <p class="points_text">YOU GOT <span id="game_over_point"></span> POINTS!</p>
-        <div id="retry_container" class="moving">
-          <div id="retry_sprite"></div>
+        <div id="game_over">
+          <audio src="lyde/wilder.mp4" id="wilder"></audio>
+          <audio src="lyde/sad.mp4" id="sad"></audio>
+          <p class="points_text">YOU GOT <span id="game_over_point"></span> POINTS!</p>
+          <div id="retry_container" class="moving">
+            <div id="retry_sprite"></div>
+          </div>
+          <div id="back_to_menu_container">
+            <div id="back_to_menu_sprite"></div>
+          </div>
         </div>
-        <div id="back_to_menu_container">
-          <div id="back_to_menu_sprite"></div>
-        </div>
-      </div>
 
-      <div id="game_over2">
-        <audio src="lyde/sad.mp4" id="sad2"></audio>
-        <p class="points_text">YOU GOT <span id="game_over_point3"></span> POINTS!</p>
-        <div id="retry_container2" class="moving">
-          <div id="retry_sprite2"></div>
+        <div id="game_over2">
+          <audio src="lyde/sad.mp4" id="sad2"></audio>
+          <p class="points_text">YOU GOT <span id="game_over_point3"></span> POINTS!</p>
+          <div id="retry_container2" class="moving">
+            <div id="retry_sprite2"></div>
+          </div>
+          <div id="back_to_menu_container3">
+            <div id="back_to_menu_sprite3"></div>
+          </div>
         </div>
-        <div id="back_to_menu_container3">
-          <div id="back_to_menu_sprite3"></div>
-        </div>
-      </div>
 
-      <div id="level_complete">
-        <audio src="lyde/mayweather.mp3" id="mayweather"></audio>
-        <p class="points_text">YOU GOT <span id="game_over_point2"></span> POINTS!</p>
-        <div id="play_again_container" class="moving">
-          <div id="play_again_sprite"></div>
-        </div>
-        <div id="back_to_menu_container2">
-          <div id="back_to_menu_sprite2"></div>
+        <div id="level_complete">
+          <audio src="lyde/mayweather.mp3" id="mayweather"></audio>
+          <p class="points_text">YOU GOT <span id="game_over_point2"></span> POINTS!</p>
+          <div id="play_again_container" class="moving">
+            <div id="play_again_sprite"></div>
+          </div>
+          <div id="back_to_menu_container2">
+            <div id="back_to_menu_sprite2"></div>
+          </div>
         </div>
       </div>
-    </div>
-    <script src="js/ny_spil.js"></script>
+      <script src="js/ny_spil.js"></script>
+    </main>
+    <footer>Lavet af Sebastian Robert Mentzel</footer>
   </body>
 </html>

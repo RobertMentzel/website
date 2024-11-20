@@ -4,6 +4,8 @@
   position: relative;
   overflow: hidden;
   container-type: inline-size;
+  margin-top: 100px;
+  margin-bottom: 100px;
 }
 
 #game {

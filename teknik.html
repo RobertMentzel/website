@@ -22,47 +22,51 @@
       </nav>
     </header>
     <main>
+      <h1>Teknisk dokumenation</h1>
       <div id="teknik">
-        <h1>Teknisk dokumenation</h1>
-        <h2>State Machine Diagram</h2>
-        <p>
-          Dette er et State Machine Diagram, som er et form for Layout Diagram i JavaScript, og skal give et overblik
-          over alle funktionerne, og hvordan de hænger sammen.
-        </p>
-        <p>
-          Det første der bliver kaldet er window, som skal load for at siden kan vises, og når siden vises vil andre
-          skærme skjules, så det kun er forsiden, som er synlig og interaktiv.
-        </p>
-        <p>
-          Derefter kan funktionen til at starte spillet netop begynde ved tryk af startknappen. Her er det kun
-          spilskærmen, som er synlig og hermed vil alle spil elementer, animation og UI-elementer nulstilles og
-          genstartes. Animationer og positioner vil genstarte på spilelementerne, når de er kørt uden interaktion fra
-          spilleren. Dog kan spilleren vælge mellem at trykke på katte eller penge hvorefter interaktion vil de følge
-          deres indhold og kalde deres reset-funktion.
-        </p>
-        <p>
-          Udover dette, så er der en 10 sekunders timer på spilskærmen, og når den er færdig vil de fører til en
-          slutSpillet funktion.
-        </p>
-        <p>
-          Denne funktion kan kun blive kaldt hvis tiden er gået og den kan lede til 2 forskellige slutskærme, som finder
-          sted i 1 gameOver funktion og en levelComplete. Hvilken slutskærm, der bliver vist afhænger af, hvilke krav er
-          opfyldt. Funktionen stopSpillet vil lytte til om der er under 10 eller lig/over 10 point efter tiden af
-          spillet er gået. Hvis spilleren fik under 10 point, så vil stopSpillet føre til gameOver 2, som har sin egen
-          unikke skærm og lyd, som bliver kørt. Hvis spilleren fik over 10 point, så vil stopSpillet føre til
-          levelComplete, som også har sin egen unikke skærm og lyd, som bliver kørt.
-        </p>
-        <p>
-          Derudover kan spilleren blive ført fra clickCat til gameOver1, hvor spilleren kan tabe ved at klikke på katte
-          3 gange. Dette er bare en sekundær måde at tabe spillet på, men gameOver1 funktionen har også sin egen
-          slutskærm og lyd, som bliver kørt.
-        </p>
-        <p>
-          Herefter kan spilleren uanset, hvilken slutskærm de er på, helt selv vælge, om de vil gå tilbage til
-          hovedmenuen/spilforsiden eller om de direkte vil starte en ny runde og forsøge igen ved gå til startSpillet.
-        </p>
-        <img src="billeder/statemachinediagram.webp" alt="" />
-        <p id="billede_tekst"><em>State Machine Diagram lavet med Draw.io extension i Visual Studio Code</em></p>
+        <div>
+          <h2>State Machine Diagram</h2>
+          <p>
+            Dette er et State Machine Diagram, som er et form for Layout Diagram i JavaScript, og skal give et overblik
+            over alle funktionerne, og hvordan de hænger sammen.
+          </p>
+          <p>
+            Det første der bliver kaldet er window, som skal load for at siden kan vises, og når siden vises vil andre
+            skærme skjules, så det kun er forsiden, som er synlig og interaktiv.
+          </p>
+          <p>
+            Derefter kan funktionen til at starte spillet netop begynde ved tryk af startknappen. Her er det kun
+            spilskærmen, som er synlig og hermed vil alle spil elementer, animation og UI-elementer nulstilles og
+            genstartes. Animationer og positioner vil genstarte på spilelementerne, når de er kørt uden interaktion fra
+            spilleren. Dog kan spilleren vælge mellem at trykke på katte eller penge hvorefter interaktion vil de følge
+            deres indhold og kalde deres reset-funktion.
+          </p>
+          <p>
+            Udover dette, så er der en 10 sekunders timer på spilskærmen, og når den er færdig vil de fører til en
+            slutSpillet funktion.
+          </p>
+          <p>
+            Denne funktion kan kun blive kaldt hvis tiden er gået og den kan lede til 2 forskellige slutskærme, som
+            finder sted i 1 gameOver funktion og en levelComplete. Hvilken slutskærm, der bliver vist afhænger af,
+            hvilke krav er opfyldt. Funktionen stopSpillet vil lytte til om der er under 10 eller lig/over 10 point
+            efter tiden af spillet er gået. Hvis spilleren fik under 10 point, så vil stopSpillet føre til gameOver 2,
+            som har sin egen unikke skærm og lyd, som bliver kørt. Hvis spilleren fik over 10 point, så vil stopSpillet
+            føre til levelComplete, som også har sin egen unikke skærm og lyd, som bliver kørt.
+          </p>
+          <p>
+            Derudover kan spilleren blive ført fra clickCat til gameOver1, hvor spilleren kan tabe ved at klikke på
+            katte 3 gange. Dette er bare en sekundær måde at tabe spillet på, men gameOver1 funktionen har også sin egen
+            slutskærm og lyd, som bliver kørt.
+          </p>
+          <p>
+            Herefter kan spilleren uanset, hvilken slutskærm de er på, helt selv vælge, om de vil gå tilbage til
+            hovedmenuen/spilforsiden eller om de direkte vil starte en ny runde og forsøge igen ved gå til startSpillet.
+          </p>
+        </div>
+        <div>
+          <img src="billeder/statemachinediagram.webp" alt="" />
+          <p id="billede_tekst"><em>State Machine Diagram lavet med Draw.io extension i Visual Studio Code</em></p>
+        </div>
       </div>
     </main>
     <footer>Lavet af Sebastian Robert Mentzel</footer>
