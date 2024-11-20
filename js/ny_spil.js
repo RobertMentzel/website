@@ -135,6 +135,9 @@ function moneyFaldReset() {
 
 function clickCat() {
   console.log("cat er klikket 1 gang");
+  document.querySelector("#hvæs").volume = 1;
+  document.querySelector("#hvæs").currentTime = 0;
+  document.querySelector("#hvæs").play();
   this.removeEventListener("mousedown", clickCat);
   liv--;
   console.log(liv);
@@ -220,6 +223,9 @@ function stopSpillet() {
 }
 function gameOver1() {
   console.log("DO BETTER");
+  document.querySelector("#sad").volume = 1;
+  document.querySelector("#sad").currentTime = 0;
+  document.querySelector("#sad").play();
   document.querySelector("#game_over").classList.remove("hide");
   document.querySelector("#retry_container").addEventListener("click", startSpillet);
 
@@ -230,6 +236,9 @@ function gameOver1() {
 
 function gameOver2() {
   console.log("You got cancelled for punching cats");
+  document.querySelector("#wilder").volume = 1;
+  document.querySelector("#wilder").currentTime = 0;
+  document.querySelector("#wilder").play();
   document.querySelector("#game_over").classList.remove("hide");
   document.querySelector("#retry_container").addEventListener("click", startSpillet);
 
@@ -255,6 +264,9 @@ function gameOver2() {
 }
 
 function levelComplete() {
+  document.querySelector("#mayweather").volume = 1;
+  document.querySelector("#mayweather").currentTime = 0;
+  document.querySelector("#mayweather").play();
   document.querySelector("#level_complete").classList.remove("hide");
   document.querySelector("#play_again_container").addEventListener("click", startSpillet);
 
