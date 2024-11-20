@@ -18,12 +18,15 @@ function sidenVises() {
   console.log("siden vises");
   document.querySelector("#mayweather").pause();
   document.querySelector("#sad").pause();
+  document.querySelector("#sad2").pause();
   document.querySelector("#wilder").pause();
 
   //skjul andre skærme
   //vis startskærm
   //gør startknap klikbar
+
   document.querySelector("#start").classList.remove("hide");
+  document.querySelector("#game_over2").classList.add("hide");
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
   document.querySelector("#startbutton_container").addEventListener("click", startSpillet);
@@ -33,8 +36,11 @@ function startSpillet() {
   console.log("start spillet");
   document.querySelector("#mayweather").pause();
   document.querySelector("#sad").pause();
+  document.querySelector("#sad2").pause();
   document.querySelector("#wilder").pause();
   document.querySelector("#start").classList.add("hide");
+
+  document.querySelector("#game_over2").classList.add("hide");
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
 
@@ -79,7 +85,7 @@ function startSpillet() {
   katBrunContainer2.addEventListener("animationiteration", catFaldReset);
   //Når animationen er færdig kaldes stopSpillet()
   if (liv <= 0) {
-    gameOver2();
+    gameOver1();
   }
 
   document.querySelector("#time_sprite").addEventListener("animationend", stopSpillet);
@@ -176,7 +182,7 @@ function catClickReset() {
   //cat skal have ny random position
   //genstart faldeanimationen
   if (liv <= 0) {
-    gameOver2();
+    gameOver1();
   }
 }
 
@@ -199,7 +205,7 @@ function stopSpillet() {
   console.log("stopSpillet");
   if (points <= 4) {
     console.log("you're trash kid");
-    gameOver1();
+    gameOver2();
   } else if (points >= 5) {
     console.log("YOU WON!");
     levelComplete();
@@ -228,22 +234,8 @@ function stopSpillet() {
   //tjek om jeg har klikket på kat 3 gange
   //tjek om jeg har mere end 10 point
 }
+
 function gameOver1() {
-  console.log("DO BETTER");
-  document.querySelector("#game_over_point").textContent = points;
-  document.querySelector("#sad").volume = 1;
-  document.querySelector("#sad").currentTime = 0;
-  document.querySelector("#sad").play();
-  document.querySelector("#game_over").classList.remove("hide");
-  document.querySelector("#retry_container").addEventListener("click", startSpillet);
-  document.querySelector("#back_to_menu_container").addEventListener("click", sidenVises);
-
-  //afspil "DO BETTER" lyd
-  //vis gameover1 skærm
-  //gør "Try again" og "main menu" knap klikbar
-}
-
-function gameOver2() {
   console.log("You got cancelled for punching cats");
   document.querySelector("#game_over_point").textContent = points;
   document.querySelector("#wilder").volume = 1;
@@ -270,6 +262,36 @@ function gameOver2() {
   katBrunContainer2.classList = "";
   katBrunContainer2.firstElementChild.classList = "";
   //afspil "CANCEL THIS MENACE" lyd
+  //vis gameover1 skærm
+  //gør "Try again" og "main menu" knap klikbar
+}
+
+function gameOver2() {
+  console.log("DO BETTER");
+  document.querySelector("#game_over_point3").textContent = points;
+  document.querySelector("#sad2").volume = 1;
+  document.querySelector("#sad2").currentTime = 0;
+  document.querySelector("#sad2").play();
+  document.querySelector("#game_over2").classList.remove("hide");
+  document.querySelector("#retry_container2").addEventListener("click", startSpillet);
+  document.querySelector("#back_to_menu_container3").addEventListener("click", sidenVises);
+  document.querySelector("#time_sprite").classList = "";
+  document.querySelector("#liv_pic1").classList = "";
+  document.querySelector("#liv_pic2").classList = "";
+  document.querySelector("#liv_pic0").classList = "";
+
+  pengesedlerContainer1.classList = "";
+  pengesedlerContainer1.firstElementChild.classList = "";
+
+  katBrunContainer1.classList = "";
+  katBrunContainer1.firstElementChild.classList = "";
+
+  pengesedlerContainer2.classList = "";
+  pengesedlerContainer2.firstElementChild.classList = "";
+
+  katBrunContainer2.classList = "";
+  katBrunContainer2.firstElementChild.classList = "";
+  //afspil "DO BETTER" lyd
   //vis gameover2 skærm
   //gør "Try again" og "main menu" knap klikbar
 }
